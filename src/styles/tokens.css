@@ -1,0 +1,91 @@
+/* Mizan Design System Tokens */
+:root {
+  --bg: #FAF8F4;
+  --surface: #FFFFFF;
+  --surface-2: #F1EEE7;
+  --ink: #1B1D21;
+  --ink-2: #5B6068;
+  --line: #E3DFD6;
+  --accent: #0F766E;
+  --accent-ink: #FFFFFF;
+  --accent-soft: #D6EFEB;
+  --gold: #B7791F;
+  --gold-soft: #F6E7C8;
+  --rose: #B4474B;
+  --rose-soft: #F6DCDD;
+  --ok: #2F7D4F;
+  --ok-soft: #DCF0E3;
+  --shadow-card: 0 1px 2px rgba(27, 29, 33, 0.04), 0 6px 20px rgba(27, 29, 33, 0.04);
+  --shadow-drawer: 0 12px 40px rgba(27, 29, 33, 0.14);
+
+  /* Isometric SVG Palette */
+  --iso-platform-top: #EDE9DF;
+  --iso-platform-left: #DFD9CC;
+  --iso-platform-right: #CEC7B7;
+  --iso-stroke: rgba(27, 29, 33, 0.18);
+  --iso-shadow: rgba(27, 29, 33, 0.12);
+  --iso-hatch: rgba(180, 71, 75, 0.25);
+
+  /* Typography */
+  --font-sans: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, serif;
+  --font-arabic: 'Amiri', 'Noto Naskh Arabic', serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #121416;
+    --surface: #1A1D20;
+    --surface-2: #23272B;
+    --ink: #ECEAE4;
+    --ink-2: #A0A5AD;
+    --line: #2E3338;
+    --accent: #4FD1C0;
+    --accent-ink: #0B1917;
+    --accent-soft: #12403B;
+    --gold: #E3B35A;
+    --gold-soft: #3D3015;
+    --rose: #E58A8D;
+    --rose-soft: #43232A;
+    --ok: #6FCF97;
+    --ok-soft: #163322;
+    --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28), 0 8px 24px rgba(0, 0, 0, 0.22);
+    --shadow-drawer: 0 16px 48px rgba(0, 0, 0, 0.5);
+
+    --iso-platform-top: #262A2E;
+    --iso-platform-left: #1E2226;
+    --iso-platform-right: #171A1D;
+    --iso-stroke: rgba(236, 234, 228, 0.22);
+    --iso-shadow: rgba(0, 0, 0, 0.45);
+    --iso-hatch: rgba(229, 138, 141, 0.28);
+  }
+}
+
+[data-theme='dark'],
+.dark {
+  --bg: #121416;
+  --surface: #1A1D20;
+  --surface-2: #23272B;
+  --ink: #ECEAE4;
+  --ink-2: #A0A5AD;
+  --line: #2E3338;
+  --accent: #4FD1C0;
+  --accent-ink: #0B1917;
+  --accent-soft: #12403B;
+  --gold: #E3B35A;
+  --gold-soft: #3D3015;
+  --rose: #E58A8D;
+  --rose-soft: #43232A;
+  --ok: #6FCF97;
+  --ok-soft: #163322;
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.28), 0 8px 24px rgba(0, 0, 0, 0.22);
+  --shadow-drawer: 0 16px 48px rgba(0, 0, 0, 0.5);
+
+  --iso-platform-top: #262A2E;
+  --iso-platform-left: #1E2226;
+  --iso-platform-right: #171A1D;
+  --iso-stroke: rgba(236, 234, 228, 0.22);
+  --iso-shadow: rgba(0, 0, 0, 0.45);
+  --iso-hatch: rgba(229, 138, 141, 0.28);
+}

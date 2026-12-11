@@ -1,0 +1,604 @@
+[
+  {
+    "id": "sharia",
+    "term": "Sharia",
+    "arabic": "شريعة",
+    "transliteration": "Shari'a",
+    "gloss": "The path to water; the broad moral-legal framework of Islam, not a single code."
+  },
+  {
+    "id": "fiqh",
+    "term": "Fiqh",
+    "arabic": "فقه",
+    "transliteration": "Fiqh",
+    "gloss": "Jurists' derived rulings, produced by human interpretation of the sources."
+  },
+  {
+    "id": "usul-al-fiqh",
+    "term": "Usul al-Fiqh",
+    "arabic": "أصول الفقه",
+    "transliteration": "Usul al-Fiqh",
+    "gloss": "The methodology jurists use to derive rulings from sources."
+  },
+  {
+    "id": "quran",
+    "term": "Quran",
+    "arabic": "القرآن",
+    "transliteration": "Al-Qur'an",
+    "gloss": "The foundational scripture of Islam."
+  },
+  {
+    "id": "sunnah",
+    "term": "Sunnah",
+    "arabic": "سنة",
+    "transliteration": "Sunnah",
+    "gloss": "Recorded teachings and practice of the Prophet Muhammad."
+  },
+  {
+    "id": "ijma",
+    "term": "Ijma",
+    "arabic": "إجماع",
+    "transliteration": "Ijma'",
+    "gloss": "Scholarly consensus on a legal issue."
+  },
+  {
+    "id": "qiyas",
+    "term": "Qiyas",
+    "arabic": "قياس",
+    "transliteration": "Qiyas",
+    "gloss": "Analogical reasoning from an established ruling to a new case."
+  },
+  {
+    "id": "ijtihad",
+    "term": "Ijtihad",
+    "arabic": "اجتهاد",
+    "transliteration": "Ijtihad",
+    "gloss": "Independent juristic reasoning to reach a ruling."
+  },
+  {
+    "id": "madhhab",
+    "term": "Madhhab",
+    "arabic": "مذهب",
+    "transliteration": "Madhhab",
+    "gloss": "A school of legal thought (Hanafi, Maliki, Shafi'i, Hanbali, Ja'fari)."
+  },
+  {
+    "id": "istihsan",
+    "term": "Istihsan",
+    "arabic": "استحسان",
+    "transliteration": "Istihsan",
+    "gloss": "Juristic preference for an equitable result over strict analogy."
+  },
+  {
+    "id": "maslahah",
+    "term": "Maslahah",
+    "arabic": "مصلحة",
+    "transliteration": "Maslahah",
+    "gloss": "Public interest or benefit."
+  },
+  {
+    "id": "maslahah-mursalah",
+    "term": "Maslahah Mursalah",
+    "arabic": "مصلحة مرسلة",
+    "transliteration": "Maslahah Mursalah",
+    "gloss": "Unrestricted public interest used when no specific text addresses a new issue."
+  },
+  {
+    "id": "urf",
+    "term": "'Urf",
+    "arabic": "عرف",
+    "transliteration": "'Urf",
+    "gloss": "Established custom that can carry legal weight."
+  },
+  {
+    "id": "istishab",
+    "term": "Istishab",
+    "arabic": "استصحاب",
+    "transliteration": "Istishab",
+    "gloss": "Presumption of continuity: a known state remains until proven changed."
+  },
+  {
+    "id": "sadd-al-dharai",
+    "term": "Sadd al-Dhara'i'",
+    "arabic": "سد الذرائع",
+    "transliteration": "Sadd al-Dhara'i'",
+    "gloss": "Blocking lawful means that foreseeably lead to harm."
+  },
+  {
+    "id": "amal-ahl-al-madina",
+    "term": "'Amal Ahl al-Madina",
+    "arabic": "عمل أهل المدينة",
+    "transliteration": "'Amal Ahl al-Madina",
+    "gloss": "Established community practice of Medina, weighted heavily in the Maliki school."
+  },
+  {
+    "id": "maqasid",
+    "term": "Maqasid al-Shariah",
+    "arabic": "مقاصد الشريعة",
+    "transliteration": "Maqasid al-Shari'a",
+    "gloss": "The higher objectives of Islamic law."
+  },
+  {
+    "id": "daruriyyat",
+    "term": "Daruriyyat",
+    "arabic": "ضروريات",
+    "transliteration": "Daruriyyat",
+    "gloss": "Necessities that must be protected (faith, life, intellect, family, wealth)."
+  },
+  {
+    "id": "hajiyyat",
+    "term": "Hajiyyat",
+    "arabic": "حاجيات",
+    "transliteration": "Hajiyyat",
+    "gloss": "Needs whose absence causes hardship, though not total collapse."
+  },
+  {
+    "id": "tahsiniyyat",
+    "term": "Tahsiniyyat",
+    "arabic": "تحسينيات",
+    "transliteration": "Tahsiniyyat",
+    "gloss": "Refinements and ethical embellishments that elevate public conduct."
+  },
+  {
+    "id": "qawaid",
+    "term": "Al-Qawa'id al-Fiqhiyyah",
+    "arabic": "القواعد الفقهية",
+    "transliteration": "Al-Qawa'id al-Fiqhiyyah",
+    "gloss": "Universal legal maxims distilled from across Islamic jurisprudence."
+  },
+  {
+    "id": "riba",
+    "term": "Riba",
+    "arabic": "ربا",
+    "transliteration": "Riba",
+    "gloss": "Prohibited increase, classically on loans or unequal exchange of same-class goods."
+  },
+  {
+    "id": "riba-al-nasiah",
+    "term": "Riba al-Nasi'ah",
+    "arabic": "ربا النسيئة",
+    "transliteration": "Riba al-Nasi'ah",
+    "gloss": "Stipulated increase charged for deferring repayment of a loan or debt."
+  },
+  {
+    "id": "riba-al-fadl",
+    "term": "Riba al-Fadl",
+    "arabic": "ربا الفضل",
+    "transliteration": "Riba al-Fadl",
+    "gloss": "Unequal spot exchange of the same class of fungible commodities (gold, silver, staple foods)."
+  },
+  {
+    "id": "gharar",
+    "term": "Gharar",
+    "arabic": "غرر",
+    "transliteration": "Gharar",
+    "gloss": "Excessive uncertainty in a contract."
+  },
+  {
+    "id": "maysir",
+    "term": "Maysir",
+    "arabic": "ميسر",
+    "transliteration": "Maysir",
+    "gloss": "Gambling or zero-sum wagering."
+  },
+  {
+    "id": "qard",
+    "term": "Qard",
+    "arabic": "قرض",
+    "transliteration": "Qard",
+    "gloss": "A loan, ideally benevolent and without stipulated increase."
+  },
+  {
+    "id": "murabaha",
+    "term": "Murabaha",
+    "arabic": "مرابحة",
+    "transliteration": "Murabaha",
+    "gloss": "Sale at disclosed cost plus an agreed profit margin."
+  },
+  {
+    "id": "milkiyyah",
+    "term": "Milkiyyah",
+    "arabic": "ملكية",
+    "transliteration": "Milkiyyah",
+    "gloss": "Legal ownership of an asset, carrying rights and responsibilities."
+  },
+  {
+    "id": "daman",
+    "term": "Daman",
+    "arabic": "ضمان",
+    "transliteration": "Daman",
+    "gloss": "Liability or bearing the risk of loss of an asset."
+  },
+  {
+    "id": "mudarabah",
+    "term": "Mudarabah",
+    "arabic": "مضاربة",
+    "transliteration": "Mudaraba",
+    "gloss": "Partnership: one side gives capital, the other gives work; profit shared by ratio."
+  },
+  {
+    "id": "rabb-al-mal",
+    "term": "Rabb al-Mal",
+    "arabic": "رب المال",
+    "transliteration": "Rabb al-Mal",
+    "gloss": "The capital provider or silent investor in a mudarabah partnership."
+  },
+  {
+    "id": "mudarib",
+    "term": "Mudarib",
+    "arabic": "مضارب",
+    "transliteration": "Mudarib",
+    "gloss": "The managing partner or entrepreneur who contributes labor and skill in a mudarabah."
+  },
+  {
+    "id": "musharakah",
+    "term": "Musharakah",
+    "arabic": "مشاركة",
+    "transliteration": "Musharaka",
+    "gloss": "Joint venture where partners share capital and profit; losses follow capital."
+  },
+  {
+    "id": "ijara",
+    "term": "Ijara",
+    "arabic": "إجارة",
+    "transliteration": "Ijara",
+    "gloss": "Leasing; the owner keeps title and rents out use."
+  },
+  {
+    "id": "ijara-wa-iqtina",
+    "term": "Ijara wa Iqtina",
+    "arabic": "إجارة واقتناء",
+    "transliteration": "Ijara muntahia bittamleek",
+    "gloss": "Lease ending in ownership transfer via a separate gift or sale contract."
+  },
+  {
+    "id": "salam",
+    "term": "Salam",
+    "arabic": "سلم",
+    "transliteration": "Salam",
+    "gloss": "Forward sale: full payment now for defined goods delivered later."
+  },
+  {
+    "id": "istisna",
+    "term": "Istisna'",
+    "arabic": "استصناع",
+    "transliteration": "Istisna'",
+    "gloss": "Contract to manufacture or build, with staged or deferred payment."
+  },
+  {
+    "id": "tawarruq",
+    "term": "Tawarruq",
+    "arabic": "تورق",
+    "transliteration": "Tawarruq",
+    "gloss": "Buying goods on credit and selling them for cash to raise funds; debated."
+  },
+  {
+    "id": "wad",
+    "term": "Wa'd",
+    "arabic": "وعد",
+    "transliteration": "Wa'd",
+    "gloss": "A promise, such as a customer's promise to buy."
+  },
+  {
+    "id": "zakat",
+    "term": "Zakat",
+    "arabic": "زكاة",
+    "transliteration": "Zakat",
+    "gloss": "Obligatory wealth levy for specified recipients."
+  },
+  {
+    "id": "nisab",
+    "term": "Nisab",
+    "arabic": "نصاب",
+    "transliteration": "Nisab",
+    "gloss": "Minimum wealth threshold above which zakat is due."
+  },
+  {
+    "id": "hawl",
+    "term": "Hawl",
+    "arabic": "حول",
+    "transliteration": "Hawl",
+    "gloss": "One lunar year of holding wealth before zakat is due."
+  },
+  {
+    "id": "waqf",
+    "term": "Waqf",
+    "arabic": "وقف",
+    "transliteration": "Waqf",
+    "gloss": "Endowment: principal preserved, income used for a charitable purpose."
+  },
+  {
+    "id": "mutawalli",
+    "term": "Mutawalli",
+    "arabic": "متولي",
+    "transliteration": "Mutawalli",
+    "gloss": "Trustee or administrator responsible for managing a waqf endowment."
+  },
+  {
+    "id": "mirath",
+    "term": "Mirath",
+    "arabic": "ميراث",
+    "transliteration": "Mirath",
+    "gloss": "Inheritance."
+  },
+  {
+    "id": "faraid",
+    "term": "'Ilm al-Fara'id",
+    "arabic": "علم الفرائض",
+    "transliteration": "'Ilm al-Fara'id",
+    "gloss": "The science of fixed inheritance shares."
+  },
+  {
+    "id": "wasiyyah",
+    "term": "Wasiyyah",
+    "arabic": "وصية",
+    "transliteration": "Wasiyya",
+    "gloss": "A bequest, limited to one third of the net estate for non-heirs."
+  },
+  {
+    "id": "awl",
+    "term": "Awl",
+    "arabic": "عول",
+    "transliteration": "'Awl",
+    "gloss": "Proportional reduction of shares when fixed shares exceed the estate."
+  },
+  {
+    "id": "radd",
+    "term": "Radd",
+    "arabic": "رد",
+    "transliteration": "Radd",
+    "gloss": "Return of surplus to fixed-share heirs when no residuary exists."
+  },
+  {
+    "id": "bayt-al-mal",
+    "term": "Bayt al-Mal",
+    "arabic": "بيت المال",
+    "transliteration": "Bayt al-Mal",
+    "gloss": "The historical public treasury."
+  },
+  {
+    "id": "fay",
+    "term": "Fay'",
+    "arabic": "فيء",
+    "transliteration": "Fay'",
+    "gloss": "Historical state revenue from lands or treaties acquired without battle."
+  },
+  {
+    "id": "kharaj",
+    "term": "Kharaj",
+    "arabic": "خراج",
+    "transliteration": "Kharaj",
+    "gloss": "Historical land tax assessed on agricultural holdings."
+  },
+  {
+    "id": "ushr",
+    "term": "'Ushr",
+    "arabic": "عشر",
+    "transliteration": "'Ushr",
+    "gloss": "Historical tenth-rate levy on rain-fed agricultural produce or trade."
+  },
+  {
+    "id": "jizya",
+    "term": "Jizya",
+    "arabic": "جزية",
+    "transliteration": "Jizya",
+    "gloss": "Historical tax on non-Muslim adult men tied to military exemption and protection."
+  },
+  {
+    "id": "sukuk",
+    "term": "Sukuk",
+    "arabic": "صكوك",
+    "transliteration": "Sukuk",
+    "gloss": "Certificates of ownership in assets, used as Islamic investment instruments."
+  },
+  {
+    "id": "takaful",
+    "term": "Takaful",
+    "arabic": "تكافل",
+    "transliteration": "Takaful",
+    "gloss": "Cooperative mutual insurance based on shared contributions."
+  },
+  {
+    "id": "tabarru",
+    "term": "Tabarru'",
+    "arabic": "تبرع",
+    "transliteration": "Tabarru'",
+    "gloss": "A donation, here a contribution to the takaful pool."
+  },
+  {
+    "id": "wakala",
+    "term": "Wakala",
+    "arabic": "وكالة",
+    "transliteration": "Wakalah",
+    "gloss": "Agency contract where an agent manages a task or fund for an agreed fee."
+  },
+  {
+    "id": "aaoifi",
+    "term": "AAOIFI",
+    "arabic": "أيوفي",
+    "transliteration": "AAOIFI",
+    "gloss": "Body that issues Shari'ah and accounting standards for Islamic finance."
+  },
+  {
+    "id": "ifsb",
+    "term": "IFSB",
+    "arabic": "مجلس الخدمات المالية الإسلامية",
+    "transliteration": "IFSB",
+    "gloss": "Islamic Financial Services Board; international prudential standard-setter."
+  },
+  {
+    "id": "suftaja",
+    "term": "Suftaja",
+    "arabic": "سفتجة",
+    "transliteration": "Suftaja",
+    "gloss": "Historical bill of exchange enabling funds deposited in one city to be collected in another."
+  },
+  {
+    "id": "sakk",
+    "term": "Sakk",
+    "arabic": "صك",
+    "transliteration": "Sakk",
+    "gloss": "Written payment order or certificate; linguistic root of the modern word check."
+  },
+  {
+    "id": "sarraf",
+    "term": "Sarraf",
+    "arabic": "صراف",
+    "transliteration": "Sarraf",
+    "gloss": "Historical money-changer and merchant banker who assayed coins and settled written sakk and suftaja notes."
+  },
+  {
+    "id": "mukus",
+    "term": "Mukus",
+    "arabic": "مكوس",
+    "transliteration": "Mukus",
+    "gloss": "Non-canonical market tolls or customs duties often criticized by classical jurists."
+  },
+  {
+    "id": "muhtasib",
+    "term": "Muhtasib",
+    "arabic": "محتسب",
+    "transliteration": "Muhtasib",
+    "gloss": "Market inspector enforcing fair weights, measures and conduct."
+  },
+  {
+    "id": "hisba",
+    "term": "Hisba",
+    "arabic": "حسبة",
+    "transliteration": "Hisba",
+    "gloss": "The institution and duty of market and public-morals oversight."
+  },
+  {
+    "id": "ihtikar",
+    "term": "Ihtikar",
+    "arabic": "احتكار",
+    "transliteration": "Ihtikar",
+    "gloss": "Hoarding essential goods during scarcity to inflate market prices."
+  },
+  {
+    "id": "qadi",
+    "term": "Qadi",
+    "arabic": "قاضي",
+    "transliteration": "Qadi",
+    "gloss": "A judge applying Islamic law."
+  },
+  {
+    "id": "mazalim",
+    "term": "Mazalim",
+    "arabic": "مظالم",
+    "transliteration": "Mazalim",
+    "gloss": "Court of grievances hearing complaints against state officials and governors."
+  },
+  {
+    "id": "siyasah",
+    "term": "Siyasah Shar'iyyah",
+    "arabic": "سياسة شرعية",
+    "transliteration": "Siyasa shar'iyya",
+    "gloss": "Governance policy within the bounds of the law."
+  },
+  {
+    "id": "bayah",
+    "term": "Bay'ah",
+    "arabic": "بيعة",
+    "transliteration": "Bay'ah",
+    "gloss": "Pledge of allegiance forming a conditional bond between ruler and community."
+  },
+  {
+    "id": "hudud",
+    "term": "Hudud",
+    "arabic": "حدود",
+    "transliteration": "Hudud",
+    "gloss": "Fixed-penalty offenses with very high proof requirements."
+  },
+  {
+    "id": "shubhah",
+    "term": "Shubhah",
+    "arabic": "شبهة",
+    "transliteration": "Shubha",
+    "gloss": "Legal doubt that blocks hudud punishment."
+  },
+  {
+    "id": "qisas",
+    "term": "Qisas",
+    "arabic": "قصاص",
+    "transliteration": "Qisas",
+    "gloss": "Equal retribution for homicide or injury, at the victim's family's option."
+  },
+  {
+    "id": "diyya",
+    "term": "Diyya",
+    "arabic": "دية",
+    "transliteration": "Diya",
+    "gloss": "Financial compensation (blood money) for homicide or injury."
+  },
+  {
+    "id": "tazir",
+    "term": "Ta'zir",
+    "arabic": "تعزير",
+    "transliteration": "Ta'zir",
+    "gloss": "Discretionary punishment for offenses outside the fixed categories."
+  },
+  {
+    "id": "nikah",
+    "term": "Nikah",
+    "arabic": "نكاح",
+    "transliteration": "Nikah",
+    "gloss": "Marriage structured as a bilateral civil contract with consent and mahr."
+  },
+  {
+    "id": "mahr",
+    "term": "Mahr",
+    "arabic": "مهر",
+    "transliteration": "Mahr",
+    "gloss": "Marriage gift paid by the groom that belongs to the bride."
+  },
+  {
+    "id": "nafaqah",
+    "term": "Nafaqah",
+    "arabic": "نفقة",
+    "transliteration": "Nafaqa",
+    "gloss": "Financial maintenance owed within marriage."
+  },
+  {
+    "id": "talaq",
+    "term": "Talaq",
+    "arabic": "طلاق",
+    "transliteration": "Talaq",
+    "gloss": "Divorce initiated by the husband."
+  },
+  {
+    "id": "khul",
+    "term": "Khul'",
+    "arabic": "خلع",
+    "transliteration": "Khul'",
+    "gloss": "Divorce initiated by the wife with return of compensation."
+  },
+  {
+    "id": "faskh",
+    "term": "Faskh",
+    "arabic": "فسخ",
+    "transliteration": "Faskh",
+    "gloss": "Judicial annulment of marriage granted by a court on grounds such as harm."
+  },
+  {
+    "id": "iddah",
+    "term": "'Iddah",
+    "arabic": "عدة",
+    "transliteration": "'Iddah",
+    "gloss": "Waiting period following divorce or bereavement before remarriage."
+  },
+  {
+    "id": "siyar",
+    "term": "Siyar",
+    "arabic": "سير",
+    "transliteration": "Siyar",
+    "gloss": "Classical Islamic law of treaties, diplomacy and war."
+  },
+  {
+    "id": "majalla",
+    "term": "Majalla",
+    "arabic": "مجلة الأحكام العدلية",
+    "transliteration": "Majalla",
+    "gloss": "1877 Ottoman civil code based on Hanafi law."
+  }
+]
