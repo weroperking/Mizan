@@ -1,22 +1,20 @@
-# Troubleshooting Cloudflare Pages: `ENOENT: package.json not found`
+# Deploying Mizan to Cloudflare Workers (Static Assets)
 
-If Cloudflare Pages fails with:
-```
-npm error path /opt/buildhome/repo/package.json
-npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/opt/buildhome/repo/package.json'
-```
+## Why `ENOENT: /opt/buildhome/repo/package.json` occurs
 
-This error means **Cloudflare is looking for `package.json` at the root of your GitHub repository, but it cannot find it there.** This typically happens for two reasons:
+When Cloudflare clones your Git repository into `/opt/buildhome/repo/` and fails immediately with:
+- `Detected the following tools from environment:` (empty)
+- `ENOENT: no such file or directory, open '/opt/buildhome/repo/package.json'`
 
-### Cause 1: Files are nested inside a subfolder in your GitHub repository
-When you pushed your project to GitHub, all files were placed inside a subfolder (e.g. `mizan` or `mizan-brief`) instead of being at the root of the git repository.
+it means **the GitHub repository/branch Cloudflare cloned does not have `package.json` at its root**:
 
-**How to fix:**
-- **Option A (Recommended)**: Move `package.json`, `src/`, `vite.config.ts`, `index.html`, and other root files directly to the **root** of your GitHub repository.
-- **Option B**: In your Cloudflare Pages dashboard, go to **Settings** → **Build configurations** → **Root directory**, and set it to the exact subfolder name where your files are nested (e.g. `mizan` or `mizan-brief`).
+1. **Code not pushed yet or wrong branch**: Confirm in GitHub that `package.json`, `wrangler.toml`, `index.html`, and `src/` actually exist on the exact branch configured in Cloudflare Workers (**Settings → Builds → Branch**). If you are editing in AI Studio, download/export the updated project and push it to that branch first.
+2. **Files nested inside a subfolder in GitHub**: If your repo looks like `my-repo/mizan/package.json` instead of `my-repo/package.json`, either move all files up to the GitHub repository root, or set **Path / Root directory** in Cloudflare Worker Build Settings to that subfolder (e.g. `/mizan`).
 
-### Cause 2: Incorrect Build Settings
-Ensure your Cloudflare Pages build settings are configured as:
-- **Root directory**: Leave blank **` `** (or set to the subfolder where `package.json` lives)
-- **Build command**: `npm run build`
-- **Build output directory**: `dist`
+## Cloudflare Worker Build Settings
+
+- **Build command**: `npm run build` (or `npm ci && npm run build`)
+- **Deploy command**: `npx wrangler deploy`
+- **Root directory / Path**: `/` (unless your files live in a subfolder on GitHub)
+
+`wrangler.toml` is preconfigured with `[assets]` (`directory = "./dist"` and `not_found_handling = "single-page-application"`).

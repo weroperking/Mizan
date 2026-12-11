@@ -1,16 +1,13 @@
-name: Deploy to Cloudflare Pages
+name: Deploy to Cloudflare Workers
 
 on:
   push:
     branches: [ main, master ]
 
 jobs:
-  build-and-deploy:
+  deploy:
     runs-on: ubuntu-latest
-    name: Build and Deploy to Cloudflare Pages
-    permissions:
-      contents: read
-      deployments: write
+    name: Build and Deploy to Cloudflare Workers
     steps:
       - name: Checkout Repository
         uses: actions/checkout@v4
@@ -27,11 +24,8 @@ jobs:
       - name: Build App
         run: npm run build
 
-      - name: Publish to Cloudflare Pages
-        uses: cloudflare/pages-action@1
+      - name: Deploy to Cloudflare Workers
+        uses: cloudflare/wrangler-action@v3
         with:
           apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
-          projectName: mizan
-          directory: dist
-          gitHubToken: ${{ secrets.GITHUB_TOKEN }}
