@@ -1,31 +1,54 @@
-# Deploying Mizan to Cloudflare Workers
+# Deploying Mizan to Cloudflare
 
-## Why Cloudflare keeps failing with `ENOENT: /opt/buildhome/repo/package.json`
+Your build has progressed! Cloudflare now successfully finds `package.json` and installs all 179 dependencies (`bun install` succeeded).
 
-Look at this line in your Cloudflare build log:
+The error you are seeing now:
 ```
-Detected the following tools from environment: 
-Executing user build command: npm run build
-npm error path /opt/buildhome/repo/package.json
+[plugin vite:build-html] /opt/buildhome/repo/index.html
+Error: Failed to resolve /src/main.tsx from /opt/buildhome/repo/index.html
 ```
-Because `Detected the following tools from environment:` is **blank**, Cloudflare cloned your GitHub repository/branch into `/opt/buildhome/repo/` and found **no `package.json` there at all**.
 
-Since this AI Studio workspace cannot push to your external GitHub repo or edit your Cloudflare dashboard, please check one of these two things on GitHub / Cloudflare:
+---
 
-### Fix 1: Make sure `package.json` is at the root of the GitHub branch Cloudflare builds
-1. Open your GitHub repository in the browser and look at the **exact branch** configured in Cloudflare (**Worker → Settings → Builds → Production branch**).
-2. Confirm whether:
-   - Your latest AI Studio files haven't been exported/pushed to that GitHub branch yet, **OR**
-   - Everything was uploaded inside a subfolder (for example `your-repo/mizan/package.json` instead of `your-repo/package.json`).
-3. Either move `package.json`, `wrangler.toml`, `index.html`, `vite.config.ts`, and `src/` to the **top level** of that branch, **or** set Cloudflare's **Build configuration → Path / Root directory** to the subfolder name.
-4. In Cloudflare Worker Build Settings, set:
-   - **Build command**: `npm install && npm run build`
-   - **Deploy command**: `npx wrangler deploy`
+## Why this happens
+1. **`src/` folder is missing from your GitHub repository branch**:
+   `src/` has 128 files. If you uploaded files using GitHub's web interface (browser drag-and-drop), GitHub has a hard limit of 100 files and often skips folders.
+2. **`index.html` had an absolute path `/src/main.tsx`**:
+   We have updated `index.html` to `./src/main.tsx` and anchored `root: __dirname` in `vite.config.ts`.
 
-### Fix 2: Deploy directly in 30 seconds from your computer (bypasses Git issues)
-Download/export the project from AI Studio, open a terminal inside the unzipped folder (where `package.json` and `wrangler.toml` are), and run:
+---
+
+## Solution 1: Push the full project including `src/` to GitHub (for Git CI)
+
+If you use Git in your terminal:
 ```bash
-npm install
-npm run deploy
+# In your local project folder:
+git add .
+git status
+# Verify that src/main.tsx and the src/ folder are listed in green (staged)
+git commit -m "Add full project source and Cloudflare config"
+git push origin main
 ```
-Wrangler will prompt you to log in to Cloudflare and publish `./dist` live to your `*.workers.dev` URL immediately.
+
+Cloudflare will automatically detect the push and run `npm run build`, which will finish in ~1.3 seconds.
+
+---
+
+## Solution 2: Instant 30-Second Deploy with Wrangler (Fastest & Guaranteed)
+
+You don't need GitHub or Cloudflare Git CI to go live. You can deploy directly to Cloudflare edge in 30 seconds:
+
+1. Download / export your project files.
+2. In your terminal in that folder, run:
+   ```bash
+   npm run deploy
+   ```
+3. Wrangler will open your browser to authorize your Cloudflare account (if not already logged in), upload `./dist`, and print your live `https://mizan.<your-subdomain>.workers.dev` URL.
+
+---
+
+## Cloudflare Dashboard Settings Reference
+If configuring in **Cloudflare Dashboard → Workers & Pages → Builds**:
+- **Build command**: `npm run build`
+- **Deploy command**: `npx wrangler deploy`
+- **Root directory**: `/` (or leave empty)
