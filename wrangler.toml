@@ -1,6 +1,8 @@
 name = "mizan"
 compatibility_date = "2024-01-01"
 
-[pages_build]
-  command = "npm run build"
-  output_dir = "dist"
+[build]
+command = "npm run build"
+
+[site]
+bucket = "./dist"
